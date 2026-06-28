@@ -1,0 +1,6 @@
+{
+  "name": "Listas y Adaptadores",
+  "description": "Una aplicación Android que demuestra el uso de RecyclerView, Adapters y el patrón ViewHolder en Kotlin para mostrar listas de tareas y de productos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
